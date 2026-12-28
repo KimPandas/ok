@@ -1,4 +1,4 @@
-# 🌐 학술 논문 번역 가이드
+# 🌐 학술 문헌 번역 가이드
 
 <img src=https://i.postimg.cc/vZk80B2v/geralt-translate-110777-1920.jpg, width=600>
 

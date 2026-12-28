@@ -11,7 +11,7 @@
 연구 분야와 목적(전 세계 통합 검색, 이공계 전문 DB, 오픈액세스, 국내 논문 등)에 따라 적절한 학술 DB를 선택해 활용합니다.
 
 ### 1. 해외 통합 및 인용 색인 DB
-* **[Google Scholar](https://google.com "Google Scholar"):** 전 세계 학술 논문, 학위논문, 단행본, 학술회의 발표자료를 폭넓게 검색할 수 있는 가장 대중적인 학술 검색 엔진입니다.
+* **[Google Scholar](https://scholar.google.com/ "Google Scholar"):** 전 세계 학술 논문, 학위논문, 단행본, 학술회의 발표자료를 폭넓게 검색할 수 있는 가장 대중적인 학술 검색 엔진입니다.
 * **[Semantic Scholar](https://semanticscholar.org "Semantic Scholar"):** AI 기반으로 논문의 핵심 요약(TL;DR)과 인용 맥락, 유사 논문을 직관적으로 탐색할 수 있는 무료 학술 검색 플랫폼입니다.
 * **[Scopus](https://scopus.com "Scopus") / [Web of Science](https://webofscience.com "Web of Science"):** 동료 심사(Peer-review)를 거친 우수 국제 학술지(SCI급 등)의 서지 정보와 인용 지수를 제공하는 대표적인 인용 색인 DB입니다. *(※ 대학 도서관 구독 인증 필요)*
 
@@ -50,7 +50,7 @@
 
 ## 🔍 단계별 검색 실습
 
-### 1단계. 검색식 입력하기 ([Google Scholar](https://google.com "Google Scholar") 기준)
+### 1단계. 검색식 입력하기 ([Google Scholar](https://scholar.google.com/ "Google Scholar") 기준)
 주제를 핵심 개념으로 쪼개고, 함께 들어가야 할 개념은 `AND`, 같은 뜻의 표현은 `OR`, 고정 구문은 큰따옴표(`" "`)로 묶습니다.
 
 ```text

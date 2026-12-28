@@ -11,7 +11,7 @@
 복잡한 사전 프로그램(Node.js 등)을 따로 깔지 않아도 **터미널에 명령어 한 줄만 복사·붙여넣기** 하면 자동으로 설치됩니다.
 
 ### 🪟 Windows 사용자
-1. 시작 메뉴에서 **`PowerShell`**을 검색해 실행합니다.
+1. 시작 메뉴에서 `PowerShell`을 검색해 실행합니다.
 2. 아래 명령어를 복사해 붙여넣고 `Enter`를 누릅니다.
    ```powershell
    irm https://claude.ai | iex

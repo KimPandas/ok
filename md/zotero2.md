@@ -1,7 +1,7 @@
 # 📝  문서 작성 도구 × Zotero 인용 연동 가이드
 
-- Zotero와 문서 작성 앱을 연동하면, **본문 인용(Citation)**과 **참고문헌 목록(Bibliography)**을 자동으로 완성할 수 있습니다. 
-- [Google Docs](https://google.com "Google Docs 공식 홈페이지")을 활용해 실습하겠습니다.
+- Zotero와 문서 작성 앱을 연동하면, **본문 인용**(Citation)과 **참고문헌 목록**(Bibliography)을 자동으로 완성할 수 있습니다. 
+- [Google Docs](https://google.com "Google Docs 공식 홈페이지")을 활용해 실습합니다.
 
 ---
 

@@ -50,7 +50,9 @@
 ---
 ## 🔍 단계별 검색 실습
 
-### 1단계. 검색식 입력하기 ([Google Scholar](https://scholar.google.com/ "Google Scholar") 기준)
+- [Google Scholar](https://scholar.google.com/ "Google Scholar") 기준으로 실습이 진행됩니다.
+
+### 1단계. 검색식 입력하기 
 주제를 핵심 개념으로 쪼개고, 함께 들어가야 할 개념은 `AND`, 같은 뜻의 표현은 `OR`, 고정 구문은 큰따옴표(`" "`)로 묶습니다.
 
 ```text

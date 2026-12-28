@@ -1,21 +1,11 @@
 # 🎓 논문 탐색 전용 AI 활용
 
-키워드 검색만으로는 내가 모르는 핵심 선행 연구나 최신 후속 연구를 놓치기 쉽습니다. 이번 단계에서는 1단계에서 확보한 **기준 논문(Seed Paper) 1편**을 출발점으로 삼아, AI 기반 학술 탐색 도구를 이용해 **인용 네트워크**(선행·후속·유사 연구)를 따라가며 핵심 문헌 **2편을 추가로 확보**합니다.
+키워드 검색만으로는 내가 모르는 핵심 선행 연구나 최신 후속 연구를 놓치기 쉽습니다. 이번 단계에서는 1단계에서 확보한 **기준 논문(Seed Paper) 1편**을 출발점으로 삼아, AI 기반 학술 탐색 도구를 이용해 핵심 문헌 **2편을 추가로 확보**합니다.
+
 
 ---
 
-## 🎯 도구별 역할 한눈에 보기
-
-| 도구 | 핵심 기능 | 오늘 실습에서의 역할 |
-| :--- | :--- | :--- |
-| **[Semantic Scholar](https://semanticscholar.org "Semantic Scholar")** | AI 한 줄 요약(`TL;DR`), 인용 맥락 분류(방법론·배경·결과 인용), 유사 논문 추천 | 기준 논문의 **핵심 요지와 직계 후속·유사 연구**를 빠르게 스캔 |
-| **[ResearchRabbit](https://researchrabbit.ai "ResearchRabbit")** | 인용 네트워크 시각화 그래프(Earlier / Later / Similar Work), Zotero 양방향 동기화 | 시간순(선행→후속) **연구 계보를 한눈에 보고 2편을 Zotero로 전송** |
-
----
-
-## 🔍 단계별 실습 가이드
-
-### 1단계. [Semantic Scholar](https://semanticscholar.org "Semantic Scholar")에서 유사·후속 논문 탐색
+## [Semantic Scholar](https://semanticscholar.org "Semantic Scholar")에서 유사·후속 논문 탐색
 1. **[Semantic Scholar](https://semanticscholar.org "Semantic Scholar") 접속 및 기준 논문 검색**
    * 검색창에 1단계 메인 타겟 논문 제목 또는 DOI를 입력합니다.
      <img src=https://i.postimg.cc/5trNymC9/image.png, width=600>
@@ -34,24 +24,10 @@
 
 ---
 
-### 2단계. [ResearchRabbit](https://researchrabbit.ai "ResearchRabbit")으로 인용 네트워크 확장 및 수집
-1. **[ResearchRabbit](https://researchrabbit.ai "ResearchRabbit") 로그인 및 컬렉션 생성**
-   * [ResearchRabbit](https://researchrabbit.ai "ResearchRabbit")에 접속(무료 회원가입/로그인)한 뒤 **`+ New Collection`**을 눌러 새 컬렉션(예: `포퍼_쿤_과학철학`)을 만듭니다.
-2. **기준 논문(Seed Paper) 추가하기**
-   * **`Add Papers`** 버튼을 클릭하고 기준 논문 제목(`Kuhn's paradigms and their early critics`) 또는 DOI(`10.1088/1742-6596/2877/1/012072`)를 검색해 컬렉션에 추가합니다.
-   * *(Tip: 우측 상단 `Connect to Zotero`를 연동하면 Zotero 컬렉션을 그대로 불러올 수도 있습니다.)*
-3. **인용 네트워크 그래프 탐색하기**
-   * 추가된 기준 논문을 클릭하면 우측에 탐색 메뉴가 열립니다. 아래 3가지 버튼을 눌러 네트워크 그래프(초록색 노드)를 펼칩니다.
-     * **`Similar Work`:** 주제가 가장 유사한 논문 군집 탐색
-     * **`Earlier Work`:** 기준 논문 이전에 발표된 **선행 연구(뿌리 논문)** 탐색
-     * **`Later Work`:** 기준 논문 이후에 발표된 **후속 연구(최신 동향)** 탐색
-   * 그래프에서 **노드(원) 크기가 크거나 연결선이 많은 핵심 논문**을 클릭해 초록을 읽어봅니다.
 
 
----
 
 ## ✅ 실습 완료 체크
 * [ ] [Semantic Scholar](https://semanticscholar.org "Semantic Scholar")에서 기준 논문의 선행·후속 논문 **2편**을 골라냈다.
-* [ ] [ResearchRabbit](https://researchrabbit.ai "ResearchRabbit")의 `Earlier Work` / `Later Work` 그래프를 통해 관련 논문을 확인했다.
 * [ ] 기존 기준 논문 1편 + 추가 수집 2편을 합쳐 **Zotero 라이브러리에 총 3편의 문헌**이 모였다.
 

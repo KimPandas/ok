@@ -14,8 +14,8 @@
 ---
 
 ## 🛠️ 사전 준비물
-* [Git](https://git-scm.com "Git 공식 홈페이지") 설치 완료 *(터미널에서 `git --version` 확인)*
-* [GitHub](https://github.com/ "GitHub 공식 홈페이지") 계정 및 로그인 *(편의상 [GitHub CLI (`gh`)](https://github.com "GitHub CLI")가 설치·로그인되어 있으면 원격 저장소 생성까지 터미널에서 자동화 가능)*
+* [Git](https://git-scm.com "Git 공식 홈페이지") 설치 완료 👉 [방법 안내](https://github.com/KimPandas/ok/blob/main/md/git.md)
+* [GitHub](https://github.com/ "GitHub 공식 홈페이지") 계정 및 로그인 완료 👉 [방법 안내](https://github.com/KimPandas/ok/blob/main/md/fork.md#1%EF%B8%8F%E2%83%A3-step-1-github-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85-%EB%B0%8F-%EB%A1%9C%EA%B7%B8%EC%9D%B8%ED%95%98%EA%B8%B0)
 * [Claude Code](https://claude.com "Claude Code 공식 문서") 설치 및 로그인 완료
 
 ---

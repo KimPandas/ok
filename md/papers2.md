@@ -28,6 +28,10 @@
    * **`References` (이 논문이 인용한 선행 연구):** 논쟁의 뿌리가 되는 핵심 선행 문헌을 확인합니다.
    * **`Related Papers` (유사 논문):** 키워드가 완전히 일치하지 않아도 주제가 맞닿아 있는 추천 논문을 확인합니다.
 
+3. **핵심 문헌 2편 추가 수집하기**
+   * 연구 맥락을 이해하는 데 꼭 필요한 **선행 논문 1편 + 후속 논문 1편**(총 2편)을 선정합니다.
+   * 논문 상세 창에서 브라우저 우측 상단의 **[Zotero Connector](https://zotero.org "Zotero Connector 다운로드")** 아이콘을 클릭해 내 Zotero 라이브러리로 저장합니다. 
+
 ---
 
 ### 2단계. [ResearchRabbit](https://researchrabbit.ai "ResearchRabbit")으로 인용 네트워크 확장 및 수집
@@ -42,14 +46,12 @@
      * **`Earlier Work`:** 기준 논문 이전에 발표된 **선행 연구(뿌리 논문)** 탐색
      * **`Later Work`:** 기준 논문 이후에 발표된 **후속 연구(최신 동향)** 탐색
    * 그래프에서 **노드(원) 크기가 크거나 연결선이 많은 핵심 논문**을 클릭해 초록을 읽어봅니다.
-4. **핵심 문헌 2편 추가 수집하기**
-   * 연구 맥락을 이해하는 데 꼭 필요한 **선행 논문 1편 + 후속 논문 1편**(총 2편)을 선정합니다.
-   * 논문 상세 창에서 `Add to Collection`을 누른 뒤, 브라우저 우측 상단의 **[Zotero Connector](https://zotero.org "Zotero Connector 다운로드")** 아이콘을 클릭해 내 Zotero 라이브러리로 저장합니다. *(또는 Zotero 연동 동기화 활용)*
+
 
 ---
 
 ## ✅ 실습 완료 체크
-* [ ] [Semantic Scholar](https://semanticscholar.org "Semantic Scholar")에서 기준 논문의 선행·후속 논문을 확인했다.
-* [ ] [ResearchRabbit](https://researchrabbit.ai "ResearchRabbit")의 `Earlier Work` / `Later Work` 그래프를 통해 선행·후속 논문 **2편**을 골라냈다.
+* [ ] [Semantic Scholar](https://semanticscholar.org "Semantic Scholar")에서 기준 논문의 선행·후속 논문 **2편**을 골라냈다.
+* [ ] [ResearchRabbit](https://researchrabbit.ai "ResearchRabbit")의 `Earlier Work` / `Later Work` 그래프를 통해 관련 논문을 확인했다.
 * [ ] 기존 기준 논문 1편 + 추가 수집 2편을 합쳐 **Zotero 라이브러리에 총 3편의 문헌**이 모였다.
 

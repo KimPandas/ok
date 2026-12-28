@@ -54,7 +54,7 @@
 주제를 핵심 개념으로 쪼개고, 함께 들어가야 할 개념은 `AND`, 같은 뜻의 표현은 `OR`, 고정 구문은 큰따옴표(`" "`)로 묶습니다.
 
 ```text
-("Karl Popper" OR Popper) AND ("Thomas Kuhn" OR Kuhn) AND "normal science"
+("Karl Popper" OR Popper) AND ("Thomas Kuhn" OR Kuhn) AND "normal science" AND "group level"
 ```
 
 * **연도 필터 확인:** 1965년 런던 학술대회 이후 이어진 논쟁을 현대적으로 정리한 논문을 찾으려면 왼쪽 필터에서 발행 연도 범위를 좁혀 봅니다.

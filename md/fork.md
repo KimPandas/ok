@@ -46,6 +46,7 @@
 
 ### 1. 강사의 강의 저장소 접속
 * 안내받은 강사의 GitHub 저장소 링크로 접속합니다.
+  
   > **강의 저장소 주소:** [https://github.com/KimPandas/cau](https://github.com/KimPandas/cau)
 
 ### 2. 우측 상단 `Fork` 버튼 클릭

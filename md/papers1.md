@@ -1,5 +1,7 @@
 # 🎓 학술 DB 문헌 검색
 
+<img src=https://i.postimg.cc/g2mtfFnb/ahmadardity-book-2463779-1920.jpg, width=600>
+
 학술 DB는 논문·학위논문·연구보고서의 서지 정보(제목, 저자, 연도, 학술지, 초록, DOI)와 원문을 모아 조건별로 찾게 해 주는 검색 시스템입니다. 오늘 실습에서는 과학철학 대표 논쟁(칼 포퍼·토머스 쿤)을 검색해 기준 논문 1편을 찾고, 브라우저의 [Zotero Connector](https://zotero.org "Zotero Connector 다운로드")로 서지 정보를 저장합니다.
 
 ---

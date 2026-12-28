@@ -96,4 +96,3 @@
 ## ✅ 실습 완료 체크
 * [ ] 단행본(`[도서]`)이 아닌 학술지 논문 또는 프리프린트 상세 페이지를 열었다.
 * [ ] Zotero에 제목, 저자, 연도, DOI가 포함된 기준 논문 1편이 저장되었다.
-* [ ] 원문 PDF가 열리지 않는 경우를 대비해 보조 타겟(*Attention Is All You Need*) [arXiv](https://arxiv.org "arXiv Attention Is All You Need") 페이지도 함께 열어 두었다.

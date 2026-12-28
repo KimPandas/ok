@@ -15,6 +15,8 @@
 
 ## 🛠️ Zotero 설치 가이드 (3-Step)
 
+<img src=https://i.postimg.cc/BQf9mz3J/image.png, width=600>
+
 Zotero를 제대로 활용하려면 **① 내 PC에 설치하는 데스크톱 프로그램**과 **② 웹 브라우저에서 논문을 보내주는 확장 프로그램(Connector)** 두 가지를 모두 설치해야 합니다.
 
 ### 1️⃣ Step 1. Zotero 데스크톱 프로그램(본체) 설치

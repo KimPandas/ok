@@ -20,7 +20,7 @@
    * 구글 문서에 문장을 작성한 뒤, 출처를 넣을 위치(마침표 앞 등)에 커서를 둡니다.
    > 예시: `과학적 지식은 정상과학과 과학혁명의 순환을 통해 발전한다.` (커서 위치)
 2. **인용 추가 버튼 클릭**
-   * 상단 메뉴 **`Zotero`** → **`Add/edit citation`** 클릭 *(또는 단축키 `Ctrl + Alt + C` / Mac `Cmd + Option + C`)*
+   * 상단 메뉴 **`Zotero`** → `Add/edit citation` 클릭 *(또는 단축키 `Ctrl + Alt + C` / Mac `Cmd + Option + C`)*
 3. **최초 1회 권한 승인 및 스타일 선택**
    * **구글 계정 승인:** 처음 실행 시 Google 계정 연결 팝업이 뜨면 본인의 구글 계정을 선택하고 **`허용(Allow)`**을 누릅니다.
    * **인용 스타일 선택:** `Document Preferences` 창이 뜨면 원하는 양식(예: **`American Psychological Association 7th edition`** 또는 **`IEEE`**)을 선택하고 `OK`를 누릅니다.
@@ -35,7 +35,7 @@
 본문 작성을 마친 뒤, 인용한 모든 논문의 참고문헌 목록을 한 번에 생성합니다.
 
 1. 문서의 **맨 마지막 줄**로 이동해 `참고문헌(References)` 제목을 적고 다음 줄에 커서를 둡니다.
-2. 상단 메뉴 **`Zotero`** → **`Add/edit bibliography`**를 클릭합니다.
+2. 상단 메뉴 **`Zotero`** → `Add/edit bibliography`를 클릭합니다.
 3. 본문에서 인용했던 모든 논문이 설정된 양식(APA 7판 등)에 맞춰 **알파벳/가나다순 또는 인용순으로 자동 정렬되어 생성**됩니다.
 
 ---

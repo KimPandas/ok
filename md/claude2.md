@@ -33,7 +33,7 @@ claude --version
 ```
 
 > 💡 **터미널 화면이 낯설다면?**
-> * [Claude 데스크톱 앱](https://claude.ai "Claude 다운로드") 상단의 **`Code` 탭**이나, **VS Code** 확장 프로그램 마켓에서 **`Claude Code`**를 설치하면 클릭 위주의 화면(GUI)으로도 동일하게 사용할 수 있습니다.
+> * [Claude 데스크톱 앱](https://claude.ai "Claude 다운로드") 상단의 **`Code` 탭**이나, **VS Code** 확장 프로그램 마켓에서 `Claude Code`를 설치하면 클릭 위주의 화면(GUI)으로도 동일하게 사용할 수 있습니다.
 
 ---
 

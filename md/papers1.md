@@ -27,6 +27,8 @@
 
 ## 🎯 타겟 문헌 안내
 
+<img src=https://i.postimg.cc/kgJR0fCG/gwahagcheolhag.png, width=600>
+
 ### 메인 타겟: 과학철학 (포퍼 vs 쿤 정상과학 논쟁)
 * **논문 제목:** *Kuhn vs. Popper on criticism and dogmatism in science: a resolution at the group level*
 * **저자 / 연도:** Darrell Patrick Rowbottom (2011)

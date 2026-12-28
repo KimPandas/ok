@@ -8,7 +8,7 @@
 ## 1️⃣ 사전 준비 및 연동 확인
 
 1. **Zotero 데스크톱 프로그램 실행:** PC에서 Zotero 본체 앱이 반드시 켜져 있어야 합니다.
-2. **Google Docs 새 문서 열기:** Chrome(또는 Edge) 브라우저에서 [Google Docs](https://google.com "Google Docs 공식 홈페이지")에 접속해 새 문서를 엽니다.
+2. **Google Docs 새 문서 열기:** Chrome(또는 Edge) 브라우저에서 [Google Docs](https://workspace.google.com/intl/ko/products/docs/ "Google Docs 공식 홈페이지")에 접속해 새 문서를 엽니다.
 3. 상단 메뉴바(`파일`, `수정`, `보기`... 맨 오른쪽)에 **`Zotero`** 메뉴가 생성되었는지 확인합니다.
    * *(※ 메뉴가 안 보인다면 Zotero Connector 설치 후 브라우저를 새로고침(`F5`)해 주세요.)*
 

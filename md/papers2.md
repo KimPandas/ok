@@ -23,9 +23,7 @@
      Kuhn's paradigms and their early critics
      ```
      *(※ 보조 타겟으로 진행할 경우 `Attention Is All You Need` 입력)*
-2. **AI 한 줄 요약(`TL;DR`) 확인**
-   * 논문 상세 페이지 상단의 **`TL;DR`**(Too Long; Didn't Read) 박스를 통해 AI가 압축한 논문의 핵심 결론을 먼저 파악합니다.
-3. **인용 및 유사 문헌 탭 탐색**
+2. **인용 및 유사 문헌 탭 탐색**
    * **`Citations` (이 논문을 인용한 후속 연구):** 기준 논문 이후에 발표된 최신 후속 연구 목록을 확인합니다. *('Highly Influential' 필터를 켜면 영향력 높은 후속 연구만 걸러볼 수 있습니다.)*
    * **`References` (이 논문이 인용한 선행 연구):** 논쟁의 뿌리가 되는 핵심 선행 문헌을 확인합니다.
    * **`Related Papers` (유사 논문):** 키워드가 완전히 일치하지 않아도 주제가 맞닿아 있는 추천 논문을 확인합니다.
@@ -51,7 +49,7 @@
 ---
 
 ## ✅ 실습 완료 체크
-* [ ] [Semantic Scholar](https://semanticscholar.org "Semantic Scholar")에서 기준 논문의 `TL;DR` 요약과 인용 맥락을 확인했다.
+* [ ] [Semantic Scholar](https://semanticscholar.org "Semantic Scholar")에서 기준 논문의 선행·후속 논문을 확인했다.
 * [ ] [ResearchRabbit](https://researchrabbit.ai "ResearchRabbit")의 `Earlier Work` / `Later Work` 그래프를 통해 선행·후속 논문 **2편**을 골라냈다.
 * [ ] 기존 기준 논문 1편 + 추가 수집 2편을 합쳐 **Zotero 라이브러리에 총 3편의 문헌**이 모였다.
 

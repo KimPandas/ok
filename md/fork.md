@@ -51,7 +51,8 @@
 
 ### 2. 우측 상단 `Fork` 버튼 클릭
 * 저장소 제목 줄 오른쪽 끝에 있는 **`Fork`** 버튼을 클릭합니다.
-<img src=https://i.postimg.cc/9FhNcMdj/image.png, width=600>
+
+  <img src=https://i.postimg.cc/9FhNcMdj/image.png, width=600>
 
 ### 3. 내 계정에 사본 저장소 생성하기 (`Create fork`)
 1. **Owner (소유자):** 본인의 GitHub 아이디가 선택되어 있는지 확인합니다.

@@ -9,7 +9,7 @@
 ## 1️⃣ 공식 사이트 링크
 
 * **웹 브라우저 접속:** [Claude 공식 홈페이지](https://claude.ai "Claude 공식 홈페이지")
-* **PC 데스크톱 앱 다운로드:** [Claude 데스크톱 앱 다운로드](https://claude.ai "Claude 데스크톱 앱 다운로드")
+* **PC 데스크톱 앱 다운로드:** [Claude 데스크톱 앱 다운로드](https://claude.com/ko "Claude 데스크톱 앱 다운로드")
 
 ---
 

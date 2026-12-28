@@ -43,7 +43,7 @@ Claude Code는 **항상 내가 작업할 프로젝트 폴더 안으로 이동한
 
 1. **작업 폴더로 이동하기**
    ```bash
-   cd C:\my_workspace
+   cd C:\research_workspace
    ```
    *(Tip: 탐색기에서 폴더를 마우스로 끌어다 터미널 창에 놓으면 경로가 자동으로 입력됩니다.)*
 

@@ -18,6 +18,7 @@
 ### 1단계. [Semantic Scholar](https://semanticscholar.org "Semantic Scholar")에서 유사·후속 논문 탐색
 1. **[Semantic Scholar](https://semanticscholar.org "Semantic Scholar") 접속 및 기준 논문 검색**
    * 검색창에 1단계 메인 타겟 논문 제목 또는 DOI를 입력합니다.
+     <img src=https://i.postimg.cc/5trNymC9/image.png, width=600>
      ```text
      Kuhn's paradigms and their early critics
      ```

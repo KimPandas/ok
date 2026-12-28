@@ -1,8 +1,8 @@
 # 🤖 클로드 코드(Claude Code) 기본 가이드
 
-**[Claude Code](https://claude.com "Claude Code 공식 문서")**는 Anthropic이 개발한 **에이전트형 AI 작업 도구**입니다. 웹 브라우저 채팅창과 달리 내 컴퓨터의 **특정 폴더 안으로 직접 들어와 논문 PDF, 데이터 파일, 코드를 읽고 수정하며 새 파일을 자동 생성**할 수 있습니다.
+[Claude Code](https://claude.com "Claude Code 공식 문서")는 Anthropic이 개발한 **에이전트형 AI 작업 도구**입니다. 웹 브라우저 채팅창과 달리 내 컴퓨터의 **특정 폴더 안으로 직접 들어와 논문 PDF, 데이터 파일, 코드를 읽고 수정하며 새 파일을 자동 생성**할 수 있습니다.
 
-> ⚠️ **사전 안내:** Claude Code는 일반 무료(Free) 계정에서는 사용할 수 없습니다. 실행 전 **[Claude Pro](https://claude.ai "Claude 공식 홈페이지") 이상의 유료 구독 플랜** 또는 **[Claude Console](https://claude.com "Claude Console")의 API 크레딧**이 등록된 계정을 준비해 주세요.
+> ⚠️ **사전 안내:** Claude Code는 일반 무료(Free) 계정에서는 사용할 수 없습니다. 실행 전 **[Claude Pro](https://claude.ai "Claude 공식 홈페이지") 이상의 유료 구독 플랜**이 등록된 계정을 준비해 주세요.
 
 ---
 

@@ -31,6 +31,7 @@
 
 ### 메인 타겟: 과학철학 (포퍼 vs 쿤 정상과학 논쟁)
 * **논문 제목:** *Kuhn vs. Popper on criticism and dogmatism in science: a resolution at the group level*
+* **번역:** 과학에서 비판과 도그마에 관한 쿤과 포퍼의 논쟁: 집단 차원의 해결책
 * **저자 / 연도:** Darrell Patrick Rowbottom (2011)
 * **학술지:** *Studies in History and Philosophy of Science Part A*, 42(1), 117–124
 * **DOI:** `10.1016/j.shpsa.2010.11.031`
@@ -38,6 +39,7 @@
 
 ### 보조 타겟 (오픈액세스 원문 바로 열기): AI 대표 논문
 * **논문 제목:** *Attention Is All You Need*
+* **번역:** 필요한 건 어텐션뿐
 * **저자 / 연도:** Ashish Vaswani 외 7명 (2017, NeurIPS 2017 / [arXiv](https://arxiv.org "arXiv Attention Is All You Need"))
 * **식별자 / DOI:** `arXiv:1706.03762` / `10.48550/arXiv.1706.03762`
 * **선정 이유:** 기관 구독 없이 초록과 PDF 전문을 즉시 열 수 있어, 뒤이은 [Claude](https://claude.ai "Claude AI") 요약·원문 대조 실습까지 막힘없이 이어집니다.

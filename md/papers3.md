@@ -53,6 +53,9 @@ research_workspace/
 ## 2️⃣ 터미널에서 Claude Code 실행 및 실전 프롬프트
 
 터미널(또는 VS Code 터미널)에서 작업 폴더(`research_workspace`)로 이동한 뒤 `claude`를 입력해 실행합니다.
+```bash
+cd C:\research_workspace
+```
 
 ### 1단계. 폴더 내 논문 목록 및 상태 점검
 ```text

@@ -1,6 +1,7 @@
 # AI 시대, 우리는 어디까지 스스로 공부해야 할까?
 
----
+<img src=https://i.postimg.cc/pLsQN1dK/AIsidae-gibongi.jpg, width=600>
+
 
 ## 오늘의 질문: AI 시대의 고민
 > **"AI가 다 짜주는데, 내가 직접 기본기를 배워야 할까?"**

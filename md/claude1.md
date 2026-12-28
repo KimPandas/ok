@@ -9,7 +9,6 @@
 ## 1️⃣ 공식 사이트 링크
 
 * **웹 브라우저 접속:** [Claude 공식 홈페이지](https://claude.ai "Claude 공식 홈페이지")
-* **모바일 앱 다운로드:** [Google Play 스토어 (Android)](https://google.com "Claude Android 앱") / [App Store (iOS)](https://apple.com "Claude iOS 앱")
 * **PC 데스크톱 앱 다운로드:** [Claude 데스크톱 앱 다운로드](https://claude.ai "Claude 데스크톱 앱 다운로드")
 
 ---

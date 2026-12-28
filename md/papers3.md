@@ -14,7 +14,7 @@
 
 ## 1️⃣ 작업 폴더 준비 및 `CLAUDE.md` 세팅
 
-Claude Code는 실행된 폴더 최상단에 **`CLAUDE.md`** 파일이 있으면, 별도로 지시하지 않아도 해당 파일의 규칙을 **작업 지침서(System Prompt)**로 자동 인식합니다.
+Claude Code는 실행된 폴더 최상단에 **`CLAUDE.md`** 파일이 있으면, 별도로 지시하지 않아도 해당 파일의 규칙을 **작업 지침서**(System Prompt)로 자동 인식합니다.
 
 ### Step 1. 작업 폴더 구조 잡기
 Zotero에서 내보낸 PDF(또는 Obsidian으로 추출한 문헌 노트)를 아래와 같이 한 폴더에 모아둡니다.

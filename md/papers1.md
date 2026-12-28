@@ -45,7 +45,7 @@
 * **번역:** 필요한 건 어텐션뿐
 * **저자 / 연도:** Ashish Vaswani 외 7명 (2017, NeurIPS 2017 / [arXiv](https://arxiv.org "arXiv Attention Is All You Need"))
 * **식별자 / DOI:** `arXiv:1706.03762` / `10.48550/arXiv.1706.03762`
-* **선정 이유:** 기관 구독 없이 초록과 PDF 전문을 즉시 열 수 있어, 뒤이은 [Claude](https://claude.ai "Claude AI") 요약·원문 대조 실습까지 막힘없이 이어집니다.
+* **선정 이유:** 기관 구독 없이 초록과 PDF 전문을 즉시 열 수 있어, 실습이 막힘없이 이어집니다.
 
 ---
 ## 🔍 단계별 검색 실습

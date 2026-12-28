@@ -19,7 +19,7 @@
 1. **[Semantic Scholar](https://semanticscholar.org "Semantic Scholar") 접속 및 기준 논문 검색**
    * 검색창에 1단계 메인 타겟 논문 제목 또는 DOI를 입력합니다.
      ```text
-     Kuhn vs. Popper on criticism and dogmatism in science
+     Kuhn's paradigms and their early critics
      ```
      *(※ 보조 타겟으로 진행할 경우 `Attention Is All You Need` 입력)*
 2. **AI 한 줄 요약(`TL;DR`) 확인**
@@ -35,7 +35,7 @@
 1. **[ResearchRabbit](https://researchrabbit.ai "ResearchRabbit") 로그인 및 컬렉션 생성**
    * [ResearchRabbit](https://researchrabbit.ai "ResearchRabbit")에 접속(무료 회원가입/로그인)한 뒤 **`+ New Collection`**을 눌러 새 컬렉션(예: `포퍼_쿤_과학철학`)을 만듭니다.
 2. **기준 논문(Seed Paper) 추가하기**
-   * **`Add Papers`** 버튼을 클릭하고 기준 논문 제목(`Kuhn vs. Popper on criticism and dogmatism in science`) 또는 DOI(`10.1016/j.shpsa.2010.11.031`)를 검색해 컬렉션에 추가합니다.
+   * **`Add Papers`** 버튼을 클릭하고 기준 논문 제목(`Kuhn's paradigms and their early critics`) 또는 DOI(`10.1088/1742-6596/2877/1/012072`)를 검색해 컬렉션에 추가합니다.
    * *(Tip: 우측 상단 `Connect to Zotero`를 연동하면 Zotero 컬렉션을 그대로 불러올 수도 있습니다.)*
 3. **인용 네트워크 그래프 탐색하기**
    * 추가된 기준 논문을 클릭하면 우측에 탐색 메뉴가 열립니다. 아래 3가지 버튼을 눌러 네트워크 그래프(초록색 노드)를 펼칩니다.

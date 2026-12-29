@@ -117,7 +117,7 @@ README.md의 '주요 시각화 결과' 섹션 아래에 데이터 분석의 한�
 1. [GitHub](https://github.com)에 로그인해 우측 상단 **`+` → New repository**를 클릭하고 저장소(예: `data_project`)를 생성합니다.
 2. 생성된 저장소의 HTTPS 주소(`https://github.com`)를 복사한 뒤 Claude Code에 입력합니다.
 ```text
-원격 저장소 주소는 https://github.com/panda-kim/data_project 이야. 이 주소로 remote를 연결하고 main 브랜치로 Push해 줘.
+원격 저장소 주소는 https://github.com/KimPandas/data_project 이야. 이 주소로 remote를 연결하고 main 브랜치로 Push해 줘.
 ```
 
 ### 📁 (선택) `data/` 폴더 데이터 수동 업로드 방법
@@ -146,13 +146,13 @@ README.md와 images/ 폴더의 그래프를 바탕으로 깔끔한 단일 웹페
 - **방법 ① 설정 화면에서 바로 접속하기 (추천)**
   1. 1~2분 뒤 현재 페이지(`Settings → Pages`)에서 **새로고침(`F5`)**을 누릅니다.
   2. 상단에 **`Your site is live at ...`** 문구와 함께 나타나는 **`Visit site`** 버튼을 클릭합니다.
-  3. 생성된 [배포 주소](https://panda-kim.github.io/data_project/)를 클릭해 내 데이터 분석 리포트가 웹에 배포된 것을 확인합니다.
+  3. 생성된 [배포 주소](https://github.com/KimPandas/data_project)를 클릭해 내 데이터 분석 리포트가 웹에 배포된 것을 확인합니다.
 
 - **방법 ② URL 규칙으로 직접 주소 만들기**
   GitHub Pages는 아래 공식 규칙에 따라 고유 웹 주소가 자동으로 부여됩니다.
   - **공식 주소 형식:** `https://<사용자명>.github.io/<저장소명>/`
   - **작성 예시:** 사용자명이 `panda-kim`이고 저장소 이름이 `data_project`인 경우
-    👉 `https://panda-kim.github.io/data_project/`
+    👉 `https://KimPandas.github.io/data_project/`
 
 
 ---

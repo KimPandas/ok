@@ -13,6 +13,7 @@
 ### 1. 해외 통합 및 인용 색인 DB
 * **[Google Scholar](https://scholar.google.com/ "Google Scholar"):** 전 세계 학술 논문, 학위논문, 단행본, 학술회의 발표자료를 폭넓게 검색할 수 있는 가장 대중적인 학술 검색 엔진입니다.
 * **[Semantic Scholar](https://semanticscholar.org "Semantic Scholar"):** AI 기반으로 논문의 핵심 요약(TL;DR)과 인용 맥락, 유사 논문을 직관적으로 탐색할 수 있는 무료 학술 검색 플랫폼입니다.
+* **[SciSpace](https://scispace.com/):** AI 기반 문헌 고찰(Literature Review) 표 자동 생성과 AI 코파일럿(Chat with PDF) 기능을 통해 여러 논문을 한눈에 비교하고 한국어로 질의응답하며 읽을 수 있는 학술 탐색 도구입니다.
 * **[Scopus](https://scopus.com "Scopus") / [Web of Science](https://webofscience.com "Web of Science"):** 동료 심사(Peer-review)를 거친 우수 국제 학술지(SCI급 등)의 서지 정보와 인용 지수를 제공하는 대표적인 인용 색인 DB입니다. *(※ 대학 도서관 구독 인증 필요)*
 
 ### 2. 이공계 분야별 전문 DB 및 프리프린트(Preprint)

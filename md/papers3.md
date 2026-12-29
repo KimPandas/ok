@@ -48,6 +48,8 @@ research_workspace/
 - **파일 저장:** 분석 결과물을 파일로 요청받으면 `outputs/` 폴더 아래에 마크다운(`.md`) 형식으로 저장하세요.
 ```
 
+- 마크다운(Markdown) 문법 연습과 실시간 미리보기는 무료 온라인 에디터인 **[Dillinger](https://dillinger.io/ "Dillinger 공식 홈페이지")**를 참고하세요.
+
 ---
 
 ## 2️⃣ 터미널에서 Claude Code 실행 및 실전 프롬프트
@@ -78,6 +80,7 @@ cd C:\research_workspace
     ```
     *(※ 생성된 `.md` 파일을 열면 테두리 선 없이 깔끔한 마크다운 표 원본 코드를 그대로 복사해 쓸 수 있습니다.)*
 
+  - 마크다운(Markdown) 문법 연습과 실시간 미리보기는 무료 온라인 에디터인 **[Dillinger](https://dillinger.io/ "Dillinger 공식 홈페이지")**를 참고하세요.
 
 ### 2단계. 기준 논문 1편 구조화 요약 및 학술 번역
 ```text

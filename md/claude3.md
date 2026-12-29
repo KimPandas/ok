@@ -136,7 +136,21 @@ README.md와 images/ 폴더의 그래프를 바탕으로 깔끔한 단일 웹페
 ### 2. GitHub Pages 활성화하기
 1. 내 GitHub 저장소 상단 **`Settings`** 탭 → 좌측 메뉴 **`Pages`** 클릭
 2. **Branch** 항목에서 `main` 브랜치(`/root`) 선택 후 **`Save`** 클릭
-3. 약 1~2분 뒤 상단에 생성되는 배포 주소(`https://github.io`)를 클릭해 내 데이터 분석 리포트가 웹에 배포된 것을 확인합니다!
+
+### 3. 완성된 웹페이지 주소 확인 및 접속 방법
+`Save`를 누른 직후에는 GitHub 서버가 웹페이지를 생성(Build)하는 중이므로 **약 1~2분 정도 대기**해야 합니다.
+
+- **방법 ① 설정 화면에서 바로 접속하기 (추천)**
+  1. 1~2분 뒤 현재 페이지(`Settings → Pages`)에서 **새로고침(`F5`)**을 누릅니다.
+  2. 상단에 **`Your site is live at ...`** 문구와 함께 나타나는 **`Visit site`** 버튼을 클릭합니다.
+  3. 생성된 배포 주소([https://github.io](https://panda-kim.github.io/data_project/))를 클릭해 내 데이터 분석 리포트가 웹에 배포된 것을 확인합니다.
+
+- **방법 ② URL 규칙으로 직접 주소 만들기**
+  GitHub Pages는 아래 공식 규칙에 따라 고유 웹 주소가 자동으로 부여됩니다.
+  - **공식 주소 형식:** `https://<사용자명>.github.io/<저장소명>/`
+  - **작성 예시:** 사용자명이 `panda-kim`이고 저장소 이름이 `data_project`인 경우
+    👉 `https://panda-kim.github.io/data_project/`
+
 
 ---
 

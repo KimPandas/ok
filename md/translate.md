@@ -22,6 +22,8 @@
 2. `번역 서비스(Service)`에서 API 키 입력칸이 없는 `Google` 또는 `Bing`을 선택하고, 대상 언어를 `한국어(Korean)`로 지정합니다.
 3. 이제 Zotero에서 영문 논문 PDF를 열고 **모르는 문장을 마우스로 드래그**하면, 우측 사이드바와 팝업창에 한국어 번역이 즉시 나타납니다.
 
+<img src=https://i.postimg.cc/jdmjsbGH/image.png, width=600>
+
 ---
 
 ## 2️⃣ 방법 2. Zotero 플러그인에 DeepL API 연결하기

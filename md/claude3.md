@@ -107,14 +107,14 @@ README.md의 '주요 시각화 결과' 섹션 아래에 데이터 분석의 한�
 
 ### 방법 A. GitHub CLI(`gh`)가 로그인된 경우 (원클릭 자동화)
 ```text
-내 GitHub 계정에 'data-project'라는 이름의 공개(Public) 원격 저장소를 새로 만들고, 지금까지 작업한 로컬 Git 커밋 내역을 모두 Push해 줘.
+내 GitHub 계정에 'data_project'라는 이름의 공개(Public) 원격 저장소를 새로 만들고, 지금까지 작업한 로컬 Git 커밋 내역을 모두 Push해 줘.
 ```
 
 ### 방법 B. GitHub 웹사이트에서 직접 저장소를 만든 경우
-1. [GitHub](https://github.com)에 로그인해 우측 상단 **`+` → New repository**를 클릭하고 저장소(예: `data-project`)를 생성합니다.
+1. [GitHub](https://github.com)에 로그인해 우측 상단 **`+` → New repository**를 클릭하고 저장소(예: `data_project`)를 생성합니다.
 2. 생성된 저장소의 HTTPS 주소(`https://github.com`)를 복사한 뒤 Claude Code에 입력합니다.
 ```text
-원격 저장소 주소는 https://github.com 이야. 이 주소로 remote를 연결하고 main 브랜치로 Push해 줘.
+원격 저장소 주소는 https://github.com/panda-kim/data_project 이야. 이 주소로 remote를 연결하고 main 브랜치로 Push해 줘.
 ```
 
 ### 📁 (선택) `data/` 폴더 데이터 수동 업로드 방법

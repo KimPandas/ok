@@ -143,7 +143,7 @@ README.md와 images/ 폴더의 그래프를 바탕으로 깔끔한 단일 웹페
 - **방법 ① 설정 화면에서 바로 접속하기 (추천)**
   1. 1~2분 뒤 현재 페이지(`Settings → Pages`)에서 **새로고침(`F5`)**을 누릅니다.
   2. 상단에 **`Your site is live at ...`** 문구와 함께 나타나는 **`Visit site`** 버튼을 클릭합니다.
-  3. 생성된 배포 주소([https://github.io](https://panda-kim.github.io/data_project/))를 클릭해 내 데이터 분석 리포트가 웹에 배포된 것을 확인합니다.
+  3. 생성된 [배포 주소](https://panda-kim.github.io/data_project/)를 클릭해 내 데이터 분석 리포트가 웹에 배포된 것을 확인합니다.
 
 - **방법 ② URL 규칙으로 직접 주소 만들기**
   GitHub Pages는 아래 공식 규칙에 따라 고유 웹 주소가 자동으로 부여됩니다.

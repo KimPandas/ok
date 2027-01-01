@@ -1,5 +1,7 @@
 # 📊 과제 안내
 
+<img src=https://i.postimg.cc/Dzn5rbMV/jung-angdae.png, width=600>
+
 ## 1. 제출 대상
 * **「중앙대학교 디지털 리터러시 교육」 불참 학생**
 

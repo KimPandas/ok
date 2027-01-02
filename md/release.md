@@ -1,4 +1,6 @@
-# 🌐 Google Colab 분석 결과 공유 및 배포 가이드 (Google Drive 활용)
+# 🌐 구글 코랩 + 구글 드라이브 배포 가이드
+
+<img src=https://i.postimg.cc/rmJ7Bgmz/image.png, width=600>
 
 - [Google Colab](https://google.com "Google Colab")에서 작성한 노트북(`.ipynb`)은 **Google Drive에 저장한 뒤 공유 링크를 생성**하는 것만으로 즉시 배포할 수 있습니다. 
 

@@ -1,6 +1,6 @@
 # 🌐 Google Colab 분석 결과 공유 및 배포 가이드 (Google Drive 활용)
 
-**[Google Colab](https://google.com "Google Colab")**에서 작성한 노트북(`.ipynb`)은 별도의 서버를 구축하지 않아도 **Google Drive에 저장한 뒤 공유 링크를 생성**하는 것만으로 즉시 배포할 수 있습니다. 
+[Google Colab](https://google.com "Google Colab")에서 작성한 노트북(`.ipynb`)은 별도의 서버를 구축하지 않아도 **Google Drive에 저장한 뒤 공유 링크를 생성**하는 것만으로 즉시 배포할 수 있습니다. 
 
 상대방은 링크만 클릭하면 별도의 파이썬 설치 없이 웹 브라우저에서 내 코드, 마크다운 설명, 시각화 그래프를 그대로 확인하고 실행해 볼 수 있습니다.
 
